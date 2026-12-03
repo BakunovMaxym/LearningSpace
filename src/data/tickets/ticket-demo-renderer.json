@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ticket-demo-renderer",
+  "number": 1,
+  "title": "Демонстрація структури білета",
+  "subtitle": "Приклад усіх підтримуваних блоків для перевірки рендерингу",
+  "tags": ["демонстрація", "епітелій", "терміни"],
+  "topics": ["Загальна гістологія"],
+  "categories": ["Методичні матеріали"],
+  "difficulty": "easy",
+  "estimatedStudyTime": 5,
+  "content": [
+    { "id": "s1", "type": "heading", "level": 2, "text": "Робота з білетом" },
+    { "id": "p1", "type": "paragraph", "runs": [{ "text": "Текст може містити " }, { "text": "жирне визначення", "marks": ["bold", "paragraph"] }, { "text": ", " }, { "text": "курсив", "marks": ["italic"] }, { "text": " та виділений термін", "marks": ["highlight"] }, { "text": "." }] },
+    { "id": "l1", "type": "list", "title": "Ієрархія понять", "listType": "ordered", "items": [{ "id": "l1-1", "runs": [{ "text": "Тканини" }], "items": [{ "id": "l1-1-1", "runs": [{ "text": "Епітеліальні" }] }, { "id": "l1-1-2", "runs": [{ "text": "Сполучні" }] }] }, { "id": "l1-2", "runs": [{ "text": "Органи" }] }] },
+    { "id": "c1", "type": "callout", "variant": "important", "title": "Ключова ідея", "runs": [{ "text": "Важливі визначення варто повторювати активним пригадуванням." }] },
+    { "id": "f1", "type": "formula", "formula": "pH = −log₁₀[H⁺]", "caption": "Приклад формульного блоку" },
+    { "id": "q1", "type": "quote", "text": "Форма клітини завжди пов’язана з її функцією.", "source": "Принцип гістології" },
+    { "id": "t1", "type": "table", "title": "Приклад таблиці", "columns": [{ "id": "a", "title": "Структура" }, { "id": "b", "title": "Роль" }], "rows": [{ "id": "r1", "cells": [[{ "text": "Ядро", "marks": ["bold"] }], [{ "text": "Зберігає генетичну інформацію" }]] }, { "id": "r2", "cells": [[{ "text": "Цитоплазма" }], [{ "text": "Містить органели" }]] }] },
+    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1WsLeP6o2tYKbzL1FCzdRZWwX_09cD8iS/view?usp=sharing", "alt": "Приклад зображення з Google Drive", "caption": "Замініть FILE_ID на ідентифікатор вашого файлу Google Drive." },
+    { "id": "d1", "type": "divider" }
+  ],
+  "images": [],
+  "references": [],
+  "metadata": { "status": "draft", "updatedAt": null }
+}
