@@ -1,6 +1,9 @@
 function directDriveUrl(url: string) {
   const match = url.match(/(?:\/d\/|id=)([\w-]+)/);
-  return match ? `https://drive.google.com/uc?export=view&id=${match[1]}` : url;
+
+  return match
+    ? `https://drive.google.com/thumbnail?id=${match[1]}&sz=w1600`
+    : url;
 }
 
 export function DriveImage({ url, alt, caption }: { url?: string; alt?: string; caption?: string }) {

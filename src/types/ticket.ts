@@ -1,4 +1,4 @@
-export type Mark = "bold" | "italic" | "underline" | "highlight" | "definition" | "code" | string;
+export type Mark = "bold" | "italic" | "underline" | "highlight" | "paragraph" | "code" | string;
 
 export interface TextRun { text: string; marks?: Mark[]; href?: string }
 
@@ -31,6 +31,7 @@ export interface Ticket {
   categories?: string[];
   difficulty?: "easy" | "medium" | "hard" | string;
   estimatedStudyTime?: number;
+  hasMicropreparations?: boolean;
   content: TicketBlock[];
   images?: TicketImage[];
   references?: unknown[];

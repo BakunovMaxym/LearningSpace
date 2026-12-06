@@ -26,7 +26,7 @@
           "text": "Основна речовина (substantia fundamentalis)",
           "marks": [
             "bold",
-            "definition"
+            "paragraph"
           ]
         },
         {
@@ -97,7 +97,7 @@
           "text": "Глікозаміноглікани (ГАГ, glycosaminoglycana)",
           "marks": [
             "bold",
-            "definition"
+            "paragraph"
           ]
         },
         {
@@ -241,7 +241,7 @@
           "text": "Протеоглікани (proteoglycana)",
           "marks": [
             "bold",
-            "definition"
+            "paragraph"
           ]
         },
         {

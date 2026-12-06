@@ -15,7 +15,7 @@ function Callout({ block }: { block: CalloutBlock }) {
 }
 
 function Steps({ block }: { block: StepsBlock }) {
-  return <section className={`steps-block ${block.layout === "horizontal" ? "steps-horizontal" : ""}`} aria-label={block.title ?? "Послідовність"}>{block.title && <h3 className="list-title">{block.title}</h3>}<ol>{block.steps.map((step, index) => <li key={step.id}><span className="step-number" aria-hidden="true">{index + 1}</span><div className="step-body">{step.title && <h4>{step.title}</h4>}{step.runs && <p><TextRuns runs={step.runs} /></p>}</div></li>)}</ol></section>;
+  return <section className={`steps-block ${block.layout === "horizontal" ? "steps-horizontal" : ""}`} aria-label={block.title ?? "Послідовність"}>{block.title && <h3 className="list-title">{block.title}</h3>}<ol>{block.steps.map((step, index) => <li key={step.id ?? index}><span className="step-number" aria-hidden="true">{index + 1}</span><div className="step-body">{step.title && <h4>{step.title}</h4>}{step.runs && <p><TextRuns runs={step.runs} /></p>}</div></li>)}</ol></section>;
 }
 
 function Unsupported({ type }: { type: string }) { return <div className="renderer-error">Блок «{type}» не підтримується або має некоректну структуру.</div>; }
