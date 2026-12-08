@@ -15,8 +15,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 15,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1pNrwvBUJfyG9tB7YwKVBqjhzgAJbGE6S/view?usp=drive_link", "alt": "сечовід", "caption": "сечовід" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1-M_aTj1q4lJ9MC-RO5baZg45-NzkuWl2/view?usp=drive_link", "alt": "стінка сечового міхура", "caption": "стінка сечового міхура" },
+    { "id": "141i1", "type": "image", "url": "https://drive.google.com/file/d/1pNrwvBUJfyG9tB7YwKVBqjhzgAJbGE6S/view?usp=drive_link", "alt": "сечовід", "caption": "сечовід" },
+    { "id": "141i2", "type": "image", "url": "https://drive.google.com/file/d/1-M_aTj1q4lJ9MC-RO5baZg45-NzkuWl2/view?usp=drive_link", "alt": "стінка сечового міхура", "caption": "стінка сечового міхура" },
           {
             "id": "s1",
             "type": "heading",

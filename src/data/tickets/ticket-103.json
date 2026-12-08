@@ -14,8 +14,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 15,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1hFRKDX5KFgkvLnOW1fyGGYNyVpgJOEbM/view?usp=drive_link", "alt": "Пласт. тільце Фатер - Пачіні", "caption": "Пласт. тільце Фатер - Пачіні" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1S_yEv01N76CXBa_mVZIKVPCim3zesoYx/view?usp=drive_link", "alt": "Шкіра пальця", "caption": "Шкіра пальця" },
+    { "id": "103i1", "type": "image", "url": "https://drive.google.com/file/d/1hFRKDX5KFgkvLnOW1fyGGYNyVpgJOEbM/view?usp=drive_link", "alt": "Пласт. тільце Фатер - Пачіні", "caption": "Пласт. тільце Фатер - Пачіні" },
+    { "id": "103i2", "type": "image", "url": "https://drive.google.com/file/d/1S_yEv01N76CXBa_mVZIKVPCim3zesoYx/view?usp=drive_link", "alt": "Шкіра пальця", "caption": "Шкіра пальця" },
           {
             "id": "b1",
             "type": "heading",

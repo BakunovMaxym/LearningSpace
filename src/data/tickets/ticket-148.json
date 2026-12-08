@@ -15,8 +15,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 16,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1H48w-4btOyBYSHf_YzlhmdLew4fqFws3/view?usp=drive_link", "alt": "матка", "caption": "матка" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1lDynIt1Cy8pKzkK2Sbq469K9rtOnv8aY/view?usp=drive_link", "alt": "маткова труба", "caption": "маткова труба" },
+    { "id": "148i1", "type": "image", "url": "https://drive.google.com/file/d/1H48w-4btOyBYSHf_YzlhmdLew4fqFws3/view?usp=drive_link", "alt": "матка", "caption": "матка" },
+    { "id": "148i2", "type": "image", "url": "https://drive.google.com/file/d/1lDynIt1Cy8pKzkK2Sbq469K9rtOnv8aY/view?usp=drive_link", "alt": "маткова труба", "caption": "маткова труба" },
           {
             "id": "s1",
             "type": "heading",

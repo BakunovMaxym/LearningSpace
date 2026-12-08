@@ -14,7 +14,7 @@
   "difficulty": "medium",
   "estimatedStudyTime": 13,
   "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1sMwM08GdGQoBQGRhKwvoA2TOitDfIHSb/view?usp=drive_link", "alt": "Щитоподібна залоза", "caption": "Щитоподібна залоза" },
+    { "id": "080i1", "type": "image", "url": "https://drive.google.com/file/d/1sMwM08GdGQoBQGRhKwvoA2TOitDfIHSb/view?usp=drive_link", "alt": "Щитоподібна залоза", "caption": "Щитоподібна залоза" },
     {
       "id": "s1",
       "type": "heading",

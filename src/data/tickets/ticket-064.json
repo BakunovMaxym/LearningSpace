@@ -13,7 +13,7 @@
   "difficulty": "medium",
   "estimatedStudyTime": 14,
   "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1UolpS78wK6CBjk7TxXDTvnA9QKk806t0/view?usp=drive_link", "alt": "стінка серця", "caption": "стінка серця" },
+    { "id": "064i1", "type": "image", "url": "https://drive.google.com/file/d/1UolpS78wK6CBjk7TxXDTvnA9QKk806t0/view?usp=drive_link", "alt": "стінка серця", "caption": "стінка серця" },
     {
       "id": "s1",
       "type": "heading",

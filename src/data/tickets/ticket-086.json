@@ -14,7 +14,7 @@
   "difficulty": "medium",
   "estimatedStudyTime": 15,
   "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1sMPA3fUmCqcWdR109Yof_udhzljG6wfU/view?usp=drive_link", "alt": "Спинний мозок", "caption": "Спинний мозок" },
+    { "id": "086i1", "type": "image", "url": "https://drive.google.com/file/d/1sMPA3fUmCqcWdR109Yof_udhzljG6wfU/view?usp=drive_link", "alt": "Спинний мозок", "caption": "Спинний мозок" },
     {
       "id": "s1",
       "type": "heading",

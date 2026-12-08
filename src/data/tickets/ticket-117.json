@@ -15,7 +15,7 @@
         "difficulty": "medium",
         "estimatedStudyTime": 15,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1gxly7VT_y-3qQdRrqjTO2xPqxhDDuEJ3/view?usp=drive_link", "alt": "Дно шлунку", "caption": "Дно шлунку" },
+    { "id": "117i1", "type": "image", "url": "https://drive.google.com/file/d/1gxly7VT_y-3qQdRrqjTO2xPqxhDDuEJ3/view?usp=drive_link", "alt": "Дно шлунку", "caption": "Дно шлунку" },
 
           {
             "id": "b1",

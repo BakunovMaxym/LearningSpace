@@ -15,8 +15,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 16,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1FjMnNNLiTxUN9hrelpi-lu6Gf65IFccg/view?usp=drive_link", "alt": "нирка щ", "caption": "нирка щ" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1p7LnW6QQk4pMNn-BVBfFuVkKUAPreIni/view?usp=drive_link", "alt": "нирка щура", "caption": "нирка щура" },
+    { "id": "135i1", "type": "image", "url": "https://drive.google.com/file/d/1FjMnNNLiTxUN9hrelpi-lu6Gf65IFccg/view?usp=drive_link", "alt": "нирка щ", "caption": "нирка щ" },
+    { "id": "135i2", "type": "image", "url": "https://drive.google.com/file/d/1p7LnW6QQk4pMNn-BVBfFuVkKUAPreIni/view?usp=drive_link", "alt": "нирка щура", "caption": "нирка щура" },
           {
             "id": "s1",
             "type": "heading",

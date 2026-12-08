@@ -13,7 +13,7 @@
   "difficulty": "medium",
   "estimatedStudyTime": 13,
   "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1azS-fpv6NGle5qy-YnZJa19lYoDSwsCg/view?usp=drive_link", "alt": "вени мязевого типу", "caption": "вени мязевого типу" },
+    { "id": "062i1", "type": "image", "url": "https://drive.google.com/file/d/1azS-fpv6NGle5qy-YnZJa19lYoDSwsCg/view?usp=drive_link", "alt": "вени мязевого типу", "caption": "вени мязевого типу" },
     {
       "id": "s1",
       "type": "heading",

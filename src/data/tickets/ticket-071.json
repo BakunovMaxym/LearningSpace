@@ -13,7 +13,7 @@
   "difficulty": "medium",
   "estimatedStudyTime": 12,
   "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1WSRP8tTd7qcVT4QgnQkkl9-qsQL_45RI/view?usp=drive_link", "alt": "селезінка", "caption": "селезінка" },
+    { "id": "071i1", "type": "image", "url": "https://drive.google.com/file/d/1WSRP8tTd7qcVT4QgnQkkl9-qsQL_45RI/view?usp=drive_link", "alt": "селезінка", "caption": "селезінка" },
     {
       "id": "s1",
       "type": "heading",

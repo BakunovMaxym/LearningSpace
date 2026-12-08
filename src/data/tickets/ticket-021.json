@@ -17,7 +17,7 @@
         "difficulty": "medium",
         "estimatedStudyTime": 18,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1upoSRzw272PLk7QmHWIMPO3a9OIDu9Wb/view?usp=drive_link", "alt": "плацента", "caption": "плацента" },
+    { "id": "021i1", "type": "image", "url": "https://drive.google.com/file/d/1upoSRzw272PLk7QmHWIMPO3a9OIDu9Wb/view?usp=drive_link", "alt": "плацента", "caption": "плацента" },
           {
             "id": "s1",
             "type": "heading",

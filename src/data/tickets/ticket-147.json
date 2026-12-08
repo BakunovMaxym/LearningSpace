@@ -15,8 +15,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 16,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1DdIBfwlyf2PW0l-DdantSGqUmPqRxyIG/view?usp=drive_link", "alt": "молочна залоза", "caption": "молочна залоза" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1Z2ij9LRa-NCkBHLrNOgF3I3Vlbk5OHqP/view?usp=drive_link", "alt": "яєчник", "caption": "яєчник" },
+    { "id": "147i1", "type": "image", "url": "https://drive.google.com/file/d/1DdIBfwlyf2PW0l-DdantSGqUmPqRxyIG/view?usp=drive_link", "alt": "молочна залоза", "caption": "молочна залоза" },
+    { "id": "147i2", "type": "image", "url": "https://drive.google.com/file/d/1Z2ij9LRa-NCkBHLrNOgF3I3Vlbk5OHqP/view?usp=drive_link", "alt": "яєчник", "caption": "яєчник" },
           {
             "id": "s1",
             "type": "heading",

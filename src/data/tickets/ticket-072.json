@@ -19,8 +19,8 @@
       "level": 2,
       "text": "Лімфоїдна тканина слизових оболонок"
     },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/14BfOVjJyP3GqUXf0heZx1Tz0KBa4Eqy5/view", "alt": "мигдалик", "caption": "мигдалик" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1SF2Pjv0a6bc-2k-20pLn3nLuJW_4A9_h/view?usp=drive_link", "alt": "мигдалик", "caption": "мигдалик" },
+    { "id": "072i1", "type": "image", "url": "https://drive.google.com/file/d/14BfOVjJyP3GqUXf0heZx1Tz0KBa4Eqy5/view", "alt": "мигдалик", "caption": "мигдалик" },
+    { "id": "072i2", "type": "image", "url": "https://drive.google.com/file/d/1SF2Pjv0a6bc-2k-20pLn3nLuJW_4A9_h/view?usp=drive_link", "alt": "мигдалик", "caption": "мигдалик" },
     {
       "id": "b1",
       "type": "paragraph",

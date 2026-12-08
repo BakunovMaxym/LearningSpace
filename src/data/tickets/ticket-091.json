@@ -14,8 +14,8 @@
         "difficulty": "medium",
         "estimatedStudyTime": 14,
         "content": [
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1tTpmwcifVj8_N1-vEHgVgyds6KhSmZmf/view?usp=drive_link", "alt": "Вегетативний ганлій", "caption": "Вегетативний ганлій" },
-    { "id": "i1", "type": "image", "url": "https://drive.google.com/file/d/1P3LQiVtNVNRn5R7EsjPcjtOcLmZqPASY/view?usp=drive_link", "alt": "Чутливий ганглій", "caption": "Чутливий ганглій" },
+    { "id": "091i1", "type": "image", "url": "https://drive.google.com/file/d/1tTpmwcifVj8_N1-vEHgVgyds6KhSmZmf/view?usp=drive_link", "alt": "Вегетативний ганлій", "caption": "Вегетативний ганлій" },
+    { "id": "091i2", "type": "image", "url": "https://drive.google.com/file/d/1P3LQiVtNVNRn5R7EsjPcjtOcLmZqPASY/view?usp=drive_link", "alt": "Чутливий ганглій", "caption": "Чутливий ганглій" },
 
           {
             "id": "s1",
