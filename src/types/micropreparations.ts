@@ -1,6 +1,6 @@
 export type Rating = "again" | "hard" | "good" | "easy";
-export type CardStatus = "new" | "review" | "mastered";
-export type StudyMode = "due" | "new" | "hard" | "all";
+export type Mastery = "new" | Rating;
+export type StudyMode = "mixed" | "hard" | "good" | "easy" | "new" | "all";
 export type QueueOrder = "random" | "difficult" | "ticket";
 
 export interface MicroprepCard {
@@ -17,19 +17,20 @@ export interface MicroprepCard {
 
 export interface CardProgress {
   cardId: string;
-  repetitions: number;
+  mastery: Mastery;
+  priority: number;
+  totalReviews: number;
+  consecutiveCorrect: number;
+  againCount: number;
+  lastReviewedAt?: string;
+  /** Preserved only while migrating legacy SM-2 records. */
+  repetitions?: number;
   lapses: number;
-  reviews: number;
   correctReviews: number;
-  lastReview?: string;
-  nextReview?: string;
-  interval: number;
-  easeFactor: number;
   lastRating?: Rating;
-  status: CardStatus;
 }
 
 export interface ReviewEvent { cardId: string; rating: Rating; at: string }
-export interface MicroprepProgressStore { version: 1; cards: Record<string, CardProgress>; reviewLog: ReviewEvent[] }
+export interface MicroprepProgressStore { version: 2; cards: Record<string, CardProgress>; reviewLog: ReviewEvent[] }
 export interface CardIssue { cardId?: string; ticketId: string; message: string }
 export interface MicroprepCollection { cards: MicroprepCard[]; issues: CardIssue[] }

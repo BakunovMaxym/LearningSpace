@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { applyRating, emptyMicroprepProgress, microprepProgressKey } from "@/lib/microprep-srs";
+import { applyRating, emptyMicroprepProgress, microprepProgressKey, migrateMicroprepProgress } from "@/lib/microprep-srs";
 import type { MicroprepProgressStore, Rating } from "@/types/micropreparations";
 
 function loadProgress(): MicroprepProgressStore {
@@ -10,8 +10,7 @@ function loadProgress(): MicroprepProgressStore {
     if (!raw) return emptyMicroprepProgress();
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== "object") return emptyMicroprepProgress();
-    const data = parsed as Partial<MicroprepProgressStore>;
-    return data.version === 1 && data.cards && data.reviewLog ? { version: 1, cards: data.cards, reviewLog: data.reviewLog } : emptyMicroprepProgress();
+    return migrateMicroprepProgress(parsed);
   } catch { return emptyMicroprepProgress(); }
 }
 
