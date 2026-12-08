@@ -23,7 +23,7 @@ export function buildStudyQueue(cards: MicroprepCard[], progress: MicroprepProgr
     return true;
   });
   if (mode === "new") queue = queue.slice(0, Math.max(1, newLimit));
-  if (mode === "mixed") return weightedOrder(queue, progress, Math.min(20, queue.length));
+  if (mode === "mixed") return weightedOrder(queue, progress, Math.round(queue.length/3));
   if (mode === "all") return shuffle(queue);
   if (order === "ticket") return queue.sort((a, b) => a.ticketNumber - b.ticketNumber || a.cardId.localeCompare(b.cardId));
   return weightedOrder(queue, progress);
